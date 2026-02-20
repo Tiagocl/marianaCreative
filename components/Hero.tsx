@@ -6,7 +6,7 @@ const socialIconClass =
 export default function Hero() {
   return (
     <section className="relative min-h-screen bg-white overflow-hidden">
-      <div className="mx-auto max-w-7xl 2xl:max-w-385 px-6 pt-24 pb-6 lg:px-12 lg:pt-28 lg:pb-8">
+      <div className="mx-auto max-w-[1280px] xl:max-w-[1280px] 2xl:max-w-[1540px] px-6 pt-24 pb-6 lg:px-12 lg:pt-28 lg:pb-8">
         <div className="grid min-h-[calc(100vh-7.5rem)] items-center gap-8 lg:min-h-[calc(100vh-9rem)] lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">
           {/* Left Content */}
           <div className="animate-fade-in-up space-y-6 lg:space-y-7">
@@ -84,7 +84,7 @@ export default function Hero() {
           <div className="relative hidden animate-fade-in lg:block" style={{ animationDelay: "200ms" }}>
             <div className="relative mx-auto w-full max-w-[20rem] xl:max-w-[22rem]">
               {/* Phone Frame */}
-              <div className="relative rounded-[3rem] bg-[#E3ECDC]/70 p-3 shadow-2xl">
+              <div className="relative rounded-[3rem] bg-[#E3ECDC] p-3 shadow-2xl">
                 <div className="relative overflow-hidden rounded-[2.5rem] bg-white">
                   <Image
                     src="/iphone.jpeg"
